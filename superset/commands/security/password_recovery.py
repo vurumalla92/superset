@@ -31,9 +31,10 @@ from __future__ import annotations
 import hmac
 import logging
 import smtplib
+from collections.abc import Callable
 from datetime import datetime, timedelta
 from types import SimpleNamespace
-from typing import Any, Callable, Optional
+from typing import Any, Optional
 from uuid import uuid4
 
 from flask import current_app
